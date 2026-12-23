@@ -2,4 +2,7 @@ Red
 Orange
 Yellow
 purple
-
+Green
+Blue
+Indigo
+voilet
