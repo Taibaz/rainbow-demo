@@ -1,6 +1,5 @@
 Red
 Orange
 Yellow
-Green
-Pink
-Pink
+purple
+
