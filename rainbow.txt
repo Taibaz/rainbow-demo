@@ -6,3 +6,4 @@ Green
 Blue
 Indigo
 voilet
+pink
